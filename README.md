@@ -384,3 +384,11 @@ The `standard` extra dependencies are `rich` and `shellingham`.
 ## License
 
 This project is licensed under the terms of the MIT license.
+
+---
+
+**Contributor Tip: ** To run the tests locally, first install dependencies with this:
+```bash
+pip install -e .
+pytest -q
+
